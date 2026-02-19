@@ -1,0 +1,21 @@
+{
+  "name": "speedgpt",
+  "version": "1.0.0",
+  "description": "speedGPT Express App ",
+  "keywords": [
+    "node",
+    "MySQL",
+    "express"
+  ],
+  "license": "ISC",
+  "author": "dhakad@tryspeed.com",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --t"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
